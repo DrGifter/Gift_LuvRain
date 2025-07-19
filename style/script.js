@@ -36,7 +36,7 @@ function rain() {
 
     if (isImage) {
     const images = [];
-    for (let i = 1; i <= 3; i++) {
+    for (let i = 1; i <= 11; i++) {
     images.push(`./style/img/Anh (${i}).jpg`);
     }
     const randomImage = images[Math.floor(Math.random() * images.length)];
